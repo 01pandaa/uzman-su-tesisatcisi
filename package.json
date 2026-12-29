@@ -1,0 +1,11 @@
+{
+  "name": "uzman-su-tesisatcisi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "uzmansutesistacisi.com: bağımlılıksız statik site",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx --yes serve -l 4173 ."
+  }
+}
