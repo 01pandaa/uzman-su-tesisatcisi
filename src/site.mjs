@@ -7,8 +7,9 @@ export const SITE = {
   phoneDisplay: '0551 856 91 22',
   phoneE164: '+905518569122',
   wa: '905518569122',
-  updated: '2026-12-29', // yasal sayfalarda ve sitemap.xml'de görünen tarih
+  updated: '2026-12-30', // yasal sayfalarda ve sitemap.xml'de görünen tarih
   gscVerification: '', // Search Console doğrulama kodu (isteğe bağlı)
+  adsTakipKey: 'a15a1b34cc1d5ff9d77e4ab5', // Web Portal Faaliyetleri Ads Takip site anahtarı (boş bırakılırsa kod eklenmez)
   ga4: '', // G-XXXXXXX (isteğe bağlı; eklenirse gizlilik sayfası otomatik güncellenir)
 };
 

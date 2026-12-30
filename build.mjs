@@ -50,6 +50,6 @@ ${pages.filter((p) => !p.noindex).map((p) => `  <url><loc>${abs(p.path)}</loc><l
 </urlset>
 `);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
-write('CNAME', SITE.domain + '\n');
+// CNAME bilerek üretilmez: GitHub Pages ayarından yönetilir.
 warn.forEach((w) => console.warn('!', w));
 console.log(`${pages.length} sayfa üretildi → ${SITE.url}`);

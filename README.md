@@ -7,7 +7,7 @@
 HTML dosyalarını elle değiştirmeyin. `src/` içinde düzenleyip yeniden üretin:
 
 ```bash
-node build.mjs     # sayfalar, sitemap.xml, robots.txt, CNAME
+node build.mjs     # sayfalar, sitemap.xml, robots.txt
 npm run dev        # üretir ve http://localhost:4173 adresinde önizler
 ```
 

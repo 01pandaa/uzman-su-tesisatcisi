@@ -102,6 +102,10 @@ ${SITE.gscVerification ? `<meta name="google-site-verification" content="${esc(S
 <script src="/assets/js/main.js?v=${p.assetV}" defer></script>
 ${SITE.ga4 ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${SITE.ga4}')</script>` : ''}
 ${schemas.map(jsonld).join('\n')}
+${SITE.adsTakipKey ? `<!-- Web Portal Faaliyetleri — Ads Takip -->
+<script src="https://www.webportalfaaliyetleri.com/ads-takip/tracker.js"
+        data-site-key="${SITE.adsTakipKey}"
+        data-api="https://uabeahpwhlujxzrsfgfq.supabase.co/functions/v1/ads-takip" async></script>` : ''}
 </head>
 <body>
 <a class="skip" href="#icerik">İçeriğe geç</a>
